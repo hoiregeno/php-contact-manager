@@ -47,7 +47,6 @@ pages/
 includes/
   api.php             handles add / edit / delete requests, returns JSON
   db.php              database connection (gitignored)
-  db.example.php      template for db.php
 css/
   style.css
 js/
