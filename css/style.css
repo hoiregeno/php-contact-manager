@@ -1,0 +1,188 @@
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --border: #dde1ea;
+  --text: #1f2430;
+  --muted: #6b7280;
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+  --danger: #dc2626;
+  --danger-dark: #b91c1c;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.wrapper {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.heading-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.action-wrapper {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Table */
+.table-wrapper {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+thead {
+  background: #eef0f8;
+}
+
+th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+tbody tr:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+
+.table-wrapper > p {
+  margin: 0;
+  padding: 1.5rem;
+  color: var(--muted);
+}
+
+/* Buttons */
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+  background: var(--primary);
+  color: #fff;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+button:disabled {
+  background: var(--muted);
+  cursor: not-allowed;
+}
+
+.deleteForm {
+  display: inline-block;
+  margin: 0;
+}
+
+.deleteForm button {
+  background: var(--danger);
+}
+
+.deleteForm button:hover {
+  background: var(--danger-dark);
+}
+
+/* Forms (add / edit) */
+.form-wrapper {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  max-width: 420px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font: inherit;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.input-box input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.input-box label {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  color: var(--muted);
+  pointer-events: none;
+  transition: 0.15s ease;
+  background: var(--surface);
+  padding: 0 0.25rem;
+}
+
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown) + label {
+  top: -0.55rem;
+  left: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--primary);
+}
+
+.form-wrapper .action-wrapper {
+  justify-content: flex-start;
+  margin-top: 0.5rem;
+}

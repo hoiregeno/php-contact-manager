@@ -1,0 +1,12 @@
+# Database credentials — never commit real credentials
+includes/db.php
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependency folders, if you ever add any
+/vendor/
+/node_modules/
